@@ -1,0 +1,1545 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>DESKTOP-F1C9KE6</Machine>
+    <WindowsUser>Admin</WindowsUser>
+    <TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+    <TargetOsVersion>10.0</TargetOsVersion>
+    <TargetOsDescription>Windows 10.0</TargetOsDescription>
+    <SolutionConfiguration>Debug|AnyCPU</SolutionConfiguration>
+    <PackageArchitecture>x64</PackageArchitecture>
+    <PackageIdentityName>com.companyname.imagedownloader</PackageIdentityName>
+    <PackageIdentityPublisher>CN=User Name</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\</IntermediateOutputPath>
+    <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
+    <PackageRegistrationPath></PackageRegistrationPath>
+    <RemoveNonLayoutFiles>false</RemoveNonLayoutFiles>
+    <DeployOptionalPackages>false</DeployOptionalPackages>
+    <WindowsSdkPath></WindowsSdkPath>
+    <LayoutDir>C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppX</LayoutDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\ImageDownloader.runtimeconfig.json">
+      <PackagePath>ImageDownloader.runtimeconfig.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\ImageDownloader.dll">
+      <PackagePath>ImageDownloader.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\apphost.exe">
+      <PackagePath>ImageDownloader.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\Resources\Raw\AboutAssets.txt">
+      <PackagePath>AboutAssets.txt</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-100.png">
+      <PackagePath>splashSplashScreen.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-125.png">
+      <PackagePath>splashSplashScreen.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-150.png">
+      <PackagePath>splashSplashScreen.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-200.png">
+      <PackagePath>splashSplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\sp\splashSplashScreen.scale-400.png">
+      <PackagePath>splashSplashScreen.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Regular.ttf">
+      <PackagePath>OpenSans-Regular.ttf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\f\OpenSans-Semibold.ttf">
+      <PackagePath>OpenSans-Semibold.ttf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\logo.scale-100.jfif">
+      <PackagePath>logo.scale-100.jfif</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\selloship.scale-100.jpg">
+      <PackagePath>selloship.scale-100.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-400.png">
+      <PackagePath>appiconLargeTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-200.png">
+      <PackagePath>appiconLargeTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-150.png">
+      <PackagePath>appiconLargeTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-125.png">
+      <PackagePath>appiconLargeTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLargeTile.scale-100.png">
+      <PackagePath>appiconLargeTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-400.png">
+      <PackagePath>appiconWideTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-200.png">
+      <PackagePath>appiconWideTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-150.png">
+      <PackagePath>appiconWideTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-125.png">
+      <PackagePath>appiconWideTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconWideTile.scale-100.png">
+      <PackagePath>appiconWideTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-400.png">
+      <PackagePath>appiconMediumTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-200.png">
+      <PackagePath>appiconMediumTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-150.png">
+      <PackagePath>appiconMediumTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-125.png">
+      <PackagePath>appiconMediumTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconMediumTile.scale-100.png">
+      <PackagePath>appiconMediumTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-400.png">
+      <PackagePath>appiconSmallTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-200.png">
+      <PackagePath>appiconSmallTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-150.png">
+      <PackagePath>appiconSmallTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-125.png">
+      <PackagePath>appiconSmallTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconSmallTile.scale-100.png">
+      <PackagePath>appiconSmallTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-400.png">
+      <PackagePath>appiconStoreLogo.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-200.png">
+      <PackagePath>appiconStoreLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-150.png">
+      <PackagePath>appiconStoreLogo.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-125.png">
+      <PackagePath>appiconStoreLogo.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconStoreLogo.scale-100.png">
+      <PackagePath>appiconStoreLogo.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-256.png">
+      <PackagePath>appiconLogo.altform-lightunplated_targetsize-256.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-48.png">
+      <PackagePath>appiconLogo.altform-lightunplated_targetsize-48.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-32.png">
+      <PackagePath>appiconLogo.altform-lightunplated_targetsize-32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-24.png">
+      <PackagePath>appiconLogo.altform-lightunplated_targetsize-24.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-16.png">
+      <PackagePath>appiconLogo.altform-lightunplated_targetsize-16.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-256.png">
+      <PackagePath>appiconLogo.altform-unplated_targetsize-256.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-48.png">
+      <PackagePath>appiconLogo.altform-unplated_targetsize-48.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-32.png">
+      <PackagePath>appiconLogo.altform-unplated_targetsize-32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-24.png">
+      <PackagePath>appiconLogo.altform-unplated_targetsize-24.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-16.png">
+      <PackagePath>appiconLogo.altform-unplated_targetsize-16.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-256.png">
+      <PackagePath>appiconLogo.targetsize-256.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-48.png">
+      <PackagePath>appiconLogo.targetsize-48.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-32.png">
+      <PackagePath>appiconLogo.targetsize-32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-24.png">
+      <PackagePath>appiconLogo.targetsize-24.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.targetsize-16.png">
+      <PackagePath>appiconLogo.targetsize-16.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-400.png">
+      <PackagePath>appiconLogo.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-200.png">
+      <PackagePath>appiconLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-150.png">
+      <PackagePath>appiconLogo.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-125.png">
+      <PackagePath>appiconLogo.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appiconLogo.scale-100.png">
+      <PackagePath>appiconLogo.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\appicon.ico">
+      <PackagePath>appicon.ico</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-400.png">
+      <PackagePath>dotnet_bot.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-200.png">
+      <PackagePath>dotnet_bot.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-150.png">
+      <PackagePath>dotnet_bot.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-125.png">
+      <PackagePath>dotnet_bot.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\resizetizer\r\dotnet_bot.scale-100.png">
+      <PackagePath>dotnet_bot.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\node\darwin-arm64\node">
+      <PackagePath>.playwright\node\darwin-arm64\node</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\node\darwin-x64\node">
+      <PackagePath>.playwright\node\darwin-x64\node</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\node\LICENSE">
+      <PackagePath>.playwright\node\LICENSE</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\node\linux-arm64\node">
+      <PackagePath>.playwright\node\linux-arm64\node</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\node\linux-x64\node">
+      <PackagePath>.playwright\node\linux-x64\node</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\node\win32_x64\node.exe">
+      <PackagePath>.playwright\node\win32_x64\node.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\api.json">
+      <PackagePath>.playwright\package\api.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\install_media_pack.ps1">
+      <PackagePath>.playwright\package\bin\install_media_pack.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\install_webkit_wsl.ps1">
+      <PackagePath>.playwright\package\bin\install_webkit_wsl.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_chrome_beta_linux.sh">
+      <PackagePath>.playwright\package\bin\reinstall_chrome_beta_linux.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_chrome_beta_mac.sh">
+      <PackagePath>.playwright\package\bin\reinstall_chrome_beta_mac.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_chrome_beta_win.ps1">
+      <PackagePath>.playwright\package\bin\reinstall_chrome_beta_win.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_chrome_stable_linux.sh">
+      <PackagePath>.playwright\package\bin\reinstall_chrome_stable_linux.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_chrome_stable_mac.sh">
+      <PackagePath>.playwright\package\bin\reinstall_chrome_stable_mac.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_chrome_stable_win.ps1">
+      <PackagePath>.playwright\package\bin\reinstall_chrome_stable_win.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_beta_linux.sh">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_beta_linux.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_beta_mac.sh">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_beta_mac.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_beta_win.ps1">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_beta_win.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_dev_linux.sh">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_dev_linux.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_dev_mac.sh">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_dev_mac.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_dev_win.ps1">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_dev_win.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_stable_linux.sh">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_stable_linux.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_stable_mac.sh">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_stable_mac.sh</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\bin\reinstall_msedge_stable_win.ps1">
+      <PackagePath>.playwright\package\bin\reinstall_msedge_stable_win.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\browsers.json">
+      <PackagePath>.playwright\package\browsers.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\cli.js">
+      <PackagePath>.playwright\package\cli.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\index.d.ts">
+      <PackagePath>.playwright\package\index.d.ts</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\index.js">
+      <PackagePath>.playwright\package\index.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\index.mjs">
+      <PackagePath>.playwright\package\index.mjs</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\androidServerImpl.js">
+      <PackagePath>.playwright\package\lib\androidServerImpl.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\browserServerImpl.js">
+      <PackagePath>.playwright\package\lib\browserServerImpl.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\android.js">
+      <PackagePath>.playwright\package\lib\client\android.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\api.js">
+      <PackagePath>.playwright\package\lib\client\api.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\artifact.js">
+      <PackagePath>.playwright\package\lib\client\artifact.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\browser.js">
+      <PackagePath>.playwright\package\lib\client\browser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\browserContext.js">
+      <PackagePath>.playwright\package\lib\client\browserContext.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\browserType.js">
+      <PackagePath>.playwright\package\lib\client\browserType.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\cdpSession.js">
+      <PackagePath>.playwright\package\lib\client\cdpSession.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\channelOwner.js">
+      <PackagePath>.playwright\package\lib\client\channelOwner.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\clientHelper.js">
+      <PackagePath>.playwright\package\lib\client\clientHelper.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\clientInstrumentation.js">
+      <PackagePath>.playwright\package\lib\client\clientInstrumentation.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\clientStackTrace.js">
+      <PackagePath>.playwright\package\lib\client\clientStackTrace.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\clock.js">
+      <PackagePath>.playwright\package\lib\client\clock.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\connection.js">
+      <PackagePath>.playwright\package\lib\client\connection.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\consoleMessage.js">
+      <PackagePath>.playwright\package\lib\client\consoleMessage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\coverage.js">
+      <PackagePath>.playwright\package\lib\client\coverage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\dialog.js">
+      <PackagePath>.playwright\package\lib\client\dialog.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\download.js">
+      <PackagePath>.playwright\package\lib\client\download.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\electron.js">
+      <PackagePath>.playwright\package\lib\client\electron.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\elementHandle.js">
+      <PackagePath>.playwright\package\lib\client\elementHandle.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\errors.js">
+      <PackagePath>.playwright\package\lib\client\errors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\eventEmitter.js">
+      <PackagePath>.playwright\package\lib\client\eventEmitter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\events.js">
+      <PackagePath>.playwright\package\lib\client\events.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\fetch.js">
+      <PackagePath>.playwright\package\lib\client\fetch.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\fileChooser.js">
+      <PackagePath>.playwright\package\lib\client\fileChooser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\fileUtils.js">
+      <PackagePath>.playwright\package\lib\client\fileUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\frame.js">
+      <PackagePath>.playwright\package\lib\client\frame.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\harRouter.js">
+      <PackagePath>.playwright\package\lib\client\harRouter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\input.js">
+      <PackagePath>.playwright\package\lib\client\input.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\jsHandle.js">
+      <PackagePath>.playwright\package\lib\client\jsHandle.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\jsonPipe.js">
+      <PackagePath>.playwright\package\lib\client\jsonPipe.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\localUtils.js">
+      <PackagePath>.playwright\package\lib\client\localUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\locator.js">
+      <PackagePath>.playwright\package\lib\client\locator.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\network.js">
+      <PackagePath>.playwright\package\lib\client\network.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\page.js">
+      <PackagePath>.playwright\package\lib\client\page.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\platform.js">
+      <PackagePath>.playwright\package\lib\client\platform.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\playwright.js">
+      <PackagePath>.playwright\package\lib\client\playwright.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\selectors.js">
+      <PackagePath>.playwright\package\lib\client\selectors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\stream.js">
+      <PackagePath>.playwright\package\lib\client\stream.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\timeoutSettings.js">
+      <PackagePath>.playwright\package\lib\client\timeoutSettings.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\tracing.js">
+      <PackagePath>.playwright\package\lib\client\tracing.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\types.js">
+      <PackagePath>.playwright\package\lib\client\types.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\video.js">
+      <PackagePath>.playwright\package\lib\client\video.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\waiter.js">
+      <PackagePath>.playwright\package\lib\client\waiter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\webError.js">
+      <PackagePath>.playwright\package\lib\client\webError.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\webSocket.js">
+      <PackagePath>.playwright\package\lib\client\webSocket.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\worker.js">
+      <PackagePath>.playwright\package\lib\client\worker.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\client\writableStream.js">
+      <PackagePath>.playwright\package\lib\client\writableStream.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\cli\driver.js">
+      <PackagePath>.playwright\package\lib\cli\driver.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\cli\program.js">
+      <PackagePath>.playwright\package\lib\cli\program.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\cli\programWithTestStub.js">
+      <PackagePath>.playwright\package\lib\cli\programWithTestStub.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\bindingsControllerSource.js">
+      <PackagePath>.playwright\package\lib\generated\bindingsControllerSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\clockSource.js">
+      <PackagePath>.playwright\package\lib\generated\clockSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\injectedScriptSource.js">
+      <PackagePath>.playwright\package\lib\generated\injectedScriptSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\pollingRecorderSource.js">
+      <PackagePath>.playwright\package\lib\generated\pollingRecorderSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\storageScriptSource.js">
+      <PackagePath>.playwright\package\lib\generated\storageScriptSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\utilityScriptSource.js">
+      <PackagePath>.playwright\package\lib\generated\utilityScriptSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\generated\webSocketMockSource.js">
+      <PackagePath>.playwright\package\lib\generated\webSocketMockSource.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\inprocess.js">
+      <PackagePath>.playwright\package\lib\inprocess.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\inProcessFactory.js">
+      <PackagePath>.playwright\package\lib\inProcessFactory.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\outofprocess.js">
+      <PackagePath>.playwright\package\lib\outofprocess.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\protocol\serializers.js">
+      <PackagePath>.playwright\package\lib\protocol\serializers.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\protocol\validator.js">
+      <PackagePath>.playwright\package\lib\protocol\validator.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\protocol\validatorPrimitives.js">
+      <PackagePath>.playwright\package\lib\protocol\validatorPrimitives.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\remote\playwrightConnection.js">
+      <PackagePath>.playwright\package\lib\remote\playwrightConnection.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\remote\playwrightServer.js">
+      <PackagePath>.playwright\package\lib\remote\playwrightServer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\android\android.js">
+      <PackagePath>.playwright\package\lib\server\android\android.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\android\backendAdb.js">
+      <PackagePath>.playwright\package\lib\server\android\backendAdb.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\artifact.js">
+      <PackagePath>.playwright\package\lib\server\artifact.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiBrowser.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiBrowser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiChromium.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiChromium.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiConnection.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiConnection.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiExecutionContext.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiExecutionContext.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiFirefox.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiFirefox.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiInput.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiInput.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiNetworkManager.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiNetworkManager.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiOverCdp.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiOverCdp.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiPage.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiPage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\bidiPdf.js">
+      <PackagePath>.playwright\package\lib\server\bidi\bidiPdf.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiCommands.d.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiCommands.d.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiDeserializer.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiDeserializer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiKeyboard.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiKeyboard.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiProtocol.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiProtocol.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiProtocolCore.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiProtocolCore.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiProtocolPermissions.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiProtocolPermissions.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\bidiSerializer.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\bidiSerializer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\bidi\third_party\firefoxPrefs.js">
+      <PackagePath>.playwright\package\lib\server\bidi\third_party\firefoxPrefs.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\browser.js">
+      <PackagePath>.playwright\package\lib\server\browser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\browserContext.js">
+      <PackagePath>.playwright\package\lib\server\browserContext.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\browserType.js">
+      <PackagePath>.playwright\package\lib\server\browserType.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\callLog.js">
+      <PackagePath>.playwright\package\lib\server\callLog.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\appIcon.png">
+      <PackagePath>.playwright\package\lib\server\chromium\appIcon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\chromium.js">
+      <PackagePath>.playwright\package\lib\server\chromium\chromium.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\chromiumSwitches.js">
+      <PackagePath>.playwright\package\lib\server\chromium\chromiumSwitches.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crBrowser.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crBrowser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crConnection.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crConnection.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crCoverage.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crCoverage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crDevTools.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crDevTools.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crDragDrop.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crDragDrop.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crExecutionContext.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crExecutionContext.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crInput.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crInput.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crNetworkManager.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crNetworkManager.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crPage.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crPage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crPdf.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crPdf.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crProtocolHelper.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crProtocolHelper.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\crServiceWorker.js">
+      <PackagePath>.playwright\package\lib\server\chromium\crServiceWorker.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\defaultFontFamilies.js">
+      <PackagePath>.playwright\package\lib\server\chromium\defaultFontFamilies.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\protocol.d.js">
+      <PackagePath>.playwright\package\lib\server\chromium\protocol.d.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\chromium\videoRecorder.js">
+      <PackagePath>.playwright\package\lib\server\chromium\videoRecorder.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\clock.js">
+      <PackagePath>.playwright\package\lib\server\clock.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\csharp.js">
+      <PackagePath>.playwright\package\lib\server\codegen\csharp.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\java.js">
+      <PackagePath>.playwright\package\lib\server\codegen\java.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\javascript.js">
+      <PackagePath>.playwright\package\lib\server\codegen\javascript.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\jsonl.js">
+      <PackagePath>.playwright\package\lib\server\codegen\jsonl.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\language.js">
+      <PackagePath>.playwright\package\lib\server\codegen\language.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\languages.js">
+      <PackagePath>.playwright\package\lib\server\codegen\languages.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\python.js">
+      <PackagePath>.playwright\package\lib\server\codegen\python.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\codegen\types.js">
+      <PackagePath>.playwright\package\lib\server\codegen\types.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\console.js">
+      <PackagePath>.playwright\package\lib\server\console.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\cookieStore.js">
+      <PackagePath>.playwright\package\lib\server\cookieStore.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\debugController.js">
+      <PackagePath>.playwright\package\lib\server\debugController.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\debugger.js">
+      <PackagePath>.playwright\package\lib\server\debugger.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\deviceDescriptors.js">
+      <PackagePath>.playwright\package\lib\server\deviceDescriptors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\deviceDescriptorsSource.json">
+      <PackagePath>.playwright\package\lib\server\deviceDescriptorsSource.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dialog.js">
+      <PackagePath>.playwright\package\lib\server\dialog.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\androidDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\androidDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\artifactDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\artifactDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\browserContextDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\browserContextDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\browserDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\browserDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\browserTypeDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\browserTypeDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\cdpSessionDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\cdpSessionDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\debugControllerDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\debugControllerDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\dialogDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\dialogDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\dispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\dispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\electronDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\electronDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\elementHandlerDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\elementHandlerDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\frameDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\frameDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\jsHandleDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\jsHandleDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\jsonPipeDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\jsonPipeDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\localUtilsDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\localUtilsDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\networkDispatchers.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\networkDispatchers.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\pageDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\pageDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\playwrightDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\playwrightDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\streamDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\streamDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\tracingDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\tracingDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\webSocketRouteDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\webSocketRouteDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dispatchers\writableStreamDispatcher.js">
+      <PackagePath>.playwright\package\lib\server\dispatchers\writableStreamDispatcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\dom.js">
+      <PackagePath>.playwright\package\lib\server\dom.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\download.js">
+      <PackagePath>.playwright\package\lib\server\download.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\electron\electron.js">
+      <PackagePath>.playwright\package\lib\server\electron\electron.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\electron\loader.js">
+      <PackagePath>.playwright\package\lib\server\electron\loader.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\errors.js">
+      <PackagePath>.playwright\package\lib\server\errors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\fetch.js">
+      <PackagePath>.playwright\package\lib\server\fetch.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\fileChooser.js">
+      <PackagePath>.playwright\package\lib\server\fileChooser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\fileUploadUtils.js">
+      <PackagePath>.playwright\package\lib\server\fileUploadUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\ffBrowser.js">
+      <PackagePath>.playwright\package\lib\server\firefox\ffBrowser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\ffConnection.js">
+      <PackagePath>.playwright\package\lib\server\firefox\ffConnection.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\ffExecutionContext.js">
+      <PackagePath>.playwright\package\lib\server\firefox\ffExecutionContext.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\ffInput.js">
+      <PackagePath>.playwright\package\lib\server\firefox\ffInput.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\ffNetworkManager.js">
+      <PackagePath>.playwright\package\lib\server\firefox\ffNetworkManager.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\ffPage.js">
+      <PackagePath>.playwright\package\lib\server\firefox\ffPage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\firefox.js">
+      <PackagePath>.playwright\package\lib\server\firefox\firefox.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\firefox\protocol.d.js">
+      <PackagePath>.playwright\package\lib\server\firefox\protocol.d.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\formData.js">
+      <PackagePath>.playwright\package\lib\server\formData.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\frames.js">
+      <PackagePath>.playwright\package\lib\server\frames.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\frameSelectors.js">
+      <PackagePath>.playwright\package\lib\server\frameSelectors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\harBackend.js">
+      <PackagePath>.playwright\package\lib\server\harBackend.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\har\harRecorder.js">
+      <PackagePath>.playwright\package\lib\server\har\harRecorder.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\har\harTracer.js">
+      <PackagePath>.playwright\package\lib\server\har\harTracer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\helper.js">
+      <PackagePath>.playwright\package\lib\server\helper.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\index.js">
+      <PackagePath>.playwright\package\lib\server\index.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\input.js">
+      <PackagePath>.playwright\package\lib\server\input.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\instrumentation.js">
+      <PackagePath>.playwright\package\lib\server\instrumentation.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\javascript.js">
+      <PackagePath>.playwright\package\lib\server\javascript.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\launchApp.js">
+      <PackagePath>.playwright\package\lib\server\launchApp.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\localUtils.js">
+      <PackagePath>.playwright\package\lib\server\localUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\macEditingCommands.js">
+      <PackagePath>.playwright\package\lib\server\macEditingCommands.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\network.js">
+      <PackagePath>.playwright\package\lib\server\network.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\page.js">
+      <PackagePath>.playwright\package\lib\server\page.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\pipeTransport.js">
+      <PackagePath>.playwright\package\lib\server\pipeTransport.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\playwright.js">
+      <PackagePath>.playwright\package\lib\server\playwright.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\progress.js">
+      <PackagePath>.playwright\package\lib\server\progress.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\protocolError.js">
+      <PackagePath>.playwright\package\lib\server\protocolError.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder.js">
+      <PackagePath>.playwright\package\lib\server\recorder.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder\chat.js">
+      <PackagePath>.playwright\package\lib\server\recorder\chat.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder\recorderApp.js">
+      <PackagePath>.playwright\package\lib\server\recorder\recorderApp.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder\recorderRunner.js">
+      <PackagePath>.playwright\package\lib\server\recorder\recorderRunner.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder\recorderSignalProcessor.js">
+      <PackagePath>.playwright\package\lib\server\recorder\recorderSignalProcessor.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder\recorderUtils.js">
+      <PackagePath>.playwright\package\lib\server\recorder\recorderUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\recorder\throttledFile.js">
+      <PackagePath>.playwright\package\lib\server\recorder\throttledFile.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\registry\browserFetcher.js">
+      <PackagePath>.playwright\package\lib\server\registry\browserFetcher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\registry\dependencies.js">
+      <PackagePath>.playwright\package\lib\server\registry\dependencies.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\registry\index.js">
+      <PackagePath>.playwright\package\lib\server\registry\index.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\registry\nativeDeps.js">
+      <PackagePath>.playwright\package\lib\server\registry\nativeDeps.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\registry\oopDownloadBrowserMain.js">
+      <PackagePath>.playwright\package\lib\server\registry\oopDownloadBrowserMain.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\screenshotter.js">
+      <PackagePath>.playwright\package\lib\server\screenshotter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\selectors.js">
+      <PackagePath>.playwright\package\lib\server\selectors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\socksClientCertificatesInterceptor.js">
+      <PackagePath>.playwright\package\lib\server\socksClientCertificatesInterceptor.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\socksInterceptor.js">
+      <PackagePath>.playwright\package\lib\server\socksInterceptor.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\trace\recorder\snapshotter.js">
+      <PackagePath>.playwright\package\lib\server\trace\recorder\snapshotter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\trace\recorder\snapshotterInjected.js">
+      <PackagePath>.playwright\package\lib\server\trace\recorder\snapshotterInjected.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\trace\recorder\tracing.js">
+      <PackagePath>.playwright\package\lib\server\trace\recorder\tracing.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\trace\test\inMemorySnapshotter.js">
+      <PackagePath>.playwright\package\lib\server\trace\test\inMemorySnapshotter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\trace\viewer\traceViewer.js">
+      <PackagePath>.playwright\package\lib\server\trace\viewer\traceViewer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\transport.js">
+      <PackagePath>.playwright\package\lib\server\transport.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\types.js">
+      <PackagePath>.playwright\package\lib\server\types.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\usKeyboardLayout.js">
+      <PackagePath>.playwright\package\lib\server\usKeyboardLayout.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\ascii.js">
+      <PackagePath>.playwright\package\lib\server\utils\ascii.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\comparators.js">
+      <PackagePath>.playwright\package\lib\server\utils\comparators.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\crypto.js">
+      <PackagePath>.playwright\package\lib\server\utils\crypto.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\debug.js">
+      <PackagePath>.playwright\package\lib\server\utils\debug.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\debugLogger.js">
+      <PackagePath>.playwright\package\lib\server\utils\debugLogger.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\env.js">
+      <PackagePath>.playwright\package\lib\server\utils\env.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\eventsHelper.js">
+      <PackagePath>.playwright\package\lib\server\utils\eventsHelper.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\expectUtils.js">
+      <PackagePath>.playwright\package\lib\server\utils\expectUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\fileUtils.js">
+      <PackagePath>.playwright\package\lib\server\utils\fileUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\happyEyeballs.js">
+      <PackagePath>.playwright\package\lib\server\utils\happyEyeballs.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\hostPlatform.js">
+      <PackagePath>.playwright\package\lib\server\utils\hostPlatform.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\httpServer.js">
+      <PackagePath>.playwright\package\lib\server\utils\httpServer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\imageUtils.js">
+      <PackagePath>.playwright\package\lib\server\utils\imageUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\image_tools\colorUtils.js">
+      <PackagePath>.playwright\package\lib\server\utils\image_tools\colorUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\image_tools\compare.js">
+      <PackagePath>.playwright\package\lib\server\utils\image_tools\compare.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\image_tools\imageChannel.js">
+      <PackagePath>.playwright\package\lib\server\utils\image_tools\imageChannel.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\image_tools\stats.js">
+      <PackagePath>.playwright\package\lib\server\utils\image_tools\stats.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\linuxUtils.js">
+      <PackagePath>.playwright\package\lib\server\utils\linuxUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\network.js">
+      <PackagePath>.playwright\package\lib\server\utils\network.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\nodePlatform.js">
+      <PackagePath>.playwright\package\lib\server\utils\nodePlatform.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\pipeTransport.js">
+      <PackagePath>.playwright\package\lib\server\utils\pipeTransport.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\processLauncher.js">
+      <PackagePath>.playwright\package\lib\server\utils\processLauncher.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\profiler.js">
+      <PackagePath>.playwright\package\lib\server\utils\profiler.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\socksProxy.js">
+      <PackagePath>.playwright\package\lib\server\utils\socksProxy.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\spawnAsync.js">
+      <PackagePath>.playwright\package\lib\server\utils\spawnAsync.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\task.js">
+      <PackagePath>.playwright\package\lib\server\utils\task.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\userAgent.js">
+      <PackagePath>.playwright\package\lib\server\utils\userAgent.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\wsServer.js">
+      <PackagePath>.playwright\package\lib\server\utils\wsServer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\zipFile.js">
+      <PackagePath>.playwright\package\lib\server\utils\zipFile.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\utils\zones.js">
+      <PackagePath>.playwright\package\lib\server\utils\zones.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\protocol.d.js">
+      <PackagePath>.playwright\package\lib\server\webkit\protocol.d.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\webkit.js">
+      <PackagePath>.playwright\package\lib\server\webkit\webkit.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkBrowser.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkBrowser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkConnection.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkConnection.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkExecutionContext.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkExecutionContext.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkInput.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkInput.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkInterceptableRequest.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkInterceptableRequest.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkPage.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkPage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkProvisionalPage.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkProvisionalPage.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\server\webkit\wkWorkers.js">
+      <PackagePath>.playwright\package\lib\server\webkit\wkWorkers.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\third_party\pixelmatch.js">
+      <PackagePath>.playwright\package\lib\third_party\pixelmatch.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils.js">
+      <PackagePath>.playwright\package\lib\utils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utilsBundle.js">
+      <PackagePath>.playwright\package\lib\utilsBundle.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utilsBundleImpl\index.js">
+      <PackagePath>.playwright\package\lib\utilsBundleImpl\index.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utilsBundleImpl\xdg-open">
+      <PackagePath>.playwright\package\lib\utilsBundleImpl\xdg-open</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\ariaSnapshot.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\ariaSnapshot.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\assert.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\assert.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\colors.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\colors.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\cssParser.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\cssParser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\cssTokenizer.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\cssTokenizer.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\headers.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\headers.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\locatorGenerators.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\locatorGenerators.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\locatorParser.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\locatorParser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\locatorUtils.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\locatorUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\manualPromise.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\manualPromise.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\mimeType.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\mimeType.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\multimap.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\multimap.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\protocolFormatter.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\protocolFormatter.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\protocolMetainfo.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\protocolMetainfo.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\rtti.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\rtti.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\selectorParser.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\selectorParser.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\semaphore.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\semaphore.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\stackTrace.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\stackTrace.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\stringUtils.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\stringUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\time.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\time.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\timeoutRunner.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\timeoutRunner.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\traceUtils.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\traceUtils.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\types.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\types.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\urlMatch.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\urlMatch.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\utils\isomorphic\utilityScriptSerializers.js">
+      <PackagePath>.playwright\package\lib\utils\isomorphic\utilityScriptSerializers.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\htmlReport\index.html">
+      <PackagePath>.playwright\package\lib\vite\htmlReport\index.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\assets\codeMirrorModule-BoWUGj0J.js">
+      <PackagePath>.playwright\package\lib\vite\recorder\assets\codeMirrorModule-BoWUGj0J.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\assets\codeMirrorModule-C3UTv-Ge.css">
+      <PackagePath>.playwright\package\lib\vite\recorder\assets\codeMirrorModule-C3UTv-Ge.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\assets\codicon-DCmgc-ay.ttf">
+      <PackagePath>.playwright\package\lib\vite\recorder\assets\codicon-DCmgc-ay.ttf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\assets\index-DJqDAOZp.js">
+      <PackagePath>.playwright\package\lib\vite\recorder\assets\index-DJqDAOZp.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\assets\index-Ri0uHF7I.css">
+      <PackagePath>.playwright\package\lib\vite\recorder\assets\index-Ri0uHF7I.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\index.html">
+      <PackagePath>.playwright\package\lib\vite\recorder\index.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\recorder\playwright-logo.svg">
+      <PackagePath>.playwright\package\lib\vite\recorder\playwright-logo.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\assets\codeMirrorModule-Bucv2d7q.js">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\assets\codeMirrorModule-Bucv2d7q.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\assets\defaultSettingsView-BEpdCv1S.js">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\assets\defaultSettingsView-BEpdCv1S.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\assets\xtermModule-CsJ4vdCR.js">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\assets\xtermModule-CsJ4vdCR.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\codeMirrorModule.C3UTv-Ge.css">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\codeMirrorModule.C3UTv-Ge.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\codicon.DCmgc-ay.ttf">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\codicon.DCmgc-ay.ttf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\defaultSettingsView.ConWv5KN.css">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\defaultSettingsView.ConWv5KN.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\index.C4Y3Aw8n.css">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\index.C4Y3Aw8n.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\index.D69TkbyG.js">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\index.D69TkbyG.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\index.html">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\index.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\manifest.webmanifest">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\manifest.webmanifest</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\playwright-logo.svg">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\playwright-logo.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\snapshot.html">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\snapshot.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\sw.bundle.js">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\sw.bundle.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\uiMode.Btcz36p_.css">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\uiMode.Btcz36p_.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\uiMode.BWTwXl41.js">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\uiMode.BWTwXl41.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\uiMode.html">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\uiMode.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\vite\traceViewer\xtermModule.DYP7pi_n.css">
+      <PackagePath>.playwright\package\lib\vite\traceViewer\xtermModule.DYP7pi_n.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\zipBundle.js">
+      <PackagePath>.playwright\package\lib\zipBundle.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\lib\zipBundleImpl.js">
+      <PackagePath>.playwright\package\lib\zipBundleImpl.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\LICENSE">
+      <PackagePath>.playwright\package\LICENSE</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\NOTICE">
+      <PackagePath>.playwright\package\NOTICE</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\package.json">
+      <PackagePath>.playwright\package\package.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\protocol.yml">
+      <PackagePath>.playwright\package\protocol.yml</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\README.md">
+      <PackagePath>.playwright\package\README.md</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\ThirdPartyNotices.txt">
+      <PackagePath>.playwright\package\ThirdPartyNotices.txt</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\types\protocol.d.ts">
+      <PackagePath>.playwright\package\types\protocol.d.ts</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\types\structs.d.ts">
+      <PackagePath>.playwright\package\types\structs.d.ts</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\.playwright\package\types\types.d.ts">
+      <PackagePath>.playwright\package\types\types.d.ts</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\buildTransitive\playwright.ps1">
+      <PackagePath>playwright.ps1</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\source\repos\ImageDownloader\ImageDownloader\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\ImageDownloader.deps.json">
+      <PackagePath>ImageDownloader.deps.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windows.sdk.net.ref\10.0.19041.57\lib\net8.0\Microsoft.Windows.SDK.NET.dll">
+      <PackagePath>Microsoft.Windows.SDK.NET.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windows.sdk.net.ref\10.0.19041.57\lib\net8.0\WinRT.Runtime.dll">
+      <PackagePath>WinRT.Runtime.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\communitytoolkit.maui\8.0.0\lib\net8.0-windows10.0.19041\CommunityToolkit.Maui.dll">
+      <PackagePath>CommunityToolkit.Maui.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\communitytoolkit.maui.core\8.0.0\lib\net8.0-windows10.0.19041\CommunityToolkit.Maui.Core.dll">
+      <PackagePath>CommunityToolkit.Maui.Core.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\htmlagilitypack\1.12.4\lib\net7.0\HtmlAgilityPack.dll">
+      <PackagePath>HtmlAgilityPack.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.bcl.asyncinterfaces\6.0.0\lib\netstandard2.1\Microsoft.Bcl.AsyncInterfaces.dll">
+      <PackagePath>Microsoft.Bcl.AsyncInterfaces.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.configuration\8.0.0\lib\net8.0\Microsoft.Extensions.Configuration.dll">
+      <PackagePath>Microsoft.Extensions.Configuration.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.configuration.abstractions\8.0.0\lib\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll">
+      <PackagePath>Microsoft.Extensions.Configuration.Abstractions.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.dependencyinjection\8.0.1\lib\net8.0\Microsoft.Extensions.DependencyInjection.dll">
+      <PackagePath>Microsoft.Extensions.DependencyInjection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.dependencyinjection.abstractions\8.0.2\lib\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll">
+      <PackagePath>Microsoft.Extensions.DependencyInjection.Abstractions.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.logging\8.0.1\lib\net8.0\Microsoft.Extensions.Logging.dll">
+      <PackagePath>Microsoft.Extensions.Logging.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.logging.abstractions\8.0.2\lib\net8.0\Microsoft.Extensions.Logging.Abstractions.dll">
+      <PackagePath>Microsoft.Extensions.Logging.Abstractions.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.logging.debug\8.0.1\lib\net8.0\Microsoft.Extensions.Logging.Debug.dll">
+      <PackagePath>Microsoft.Extensions.Logging.Debug.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.options\8.0.2\lib\net8.0\Microsoft.Extensions.Options.dll">
+      <PackagePath>Microsoft.Extensions.Options.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.extensions.primitives\8.0.0\lib\net8.0\Microsoft.Extensions.Primitives.dll">
+      <PackagePath>Microsoft.Extensions.Primitives.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.graphics.win2d\1.2.0\lib\net6.0-windows10.0.19041.0\Microsoft.Graphics.Canvas.Interop.dll">
+      <PackagePath>Microsoft.Graphics.Canvas.Interop.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.io.recyclablememorystream\3.0.1\lib\net6.0\Microsoft.IO.RecyclableMemoryStream.dll">
+      <PackagePath>Microsoft.IO.RecyclableMemoryStream.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.compatibility\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.Compatibility.dll">
+      <PackagePath>Microsoft.Maui.Controls.Compatibility.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.dll">
+      <PackagePath>Microsoft.Maui.Controls.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.xaml\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.Xaml.dll">
+      <PackagePath>Microsoft.Maui.Controls.Xaml.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.core\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.dll">
+      <PackagePath>Microsoft.Maui.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.essentials\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Essentials.dll">
+      <PackagePath>Microsoft.Maui.Essentials.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.graphics\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Graphics.dll">
+      <PackagePath>Microsoft.Maui.Graphics.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.graphics.win2d.winui.desktop\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll">
+      <PackagePath>Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.playwright\1.57.0\lib\netstandard2.0\Microsoft.Playwright.dll">
+      <PackagePath>Microsoft.Playwright.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.InteractiveExperiences.Projection.dll">
+      <PackagePath>Microsoft.InteractiveExperiences.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.WinUI.dll">
+      <PackagePath>Microsoft.WinUI.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.AppLifecycle.Projection.dll">
+      <PackagePath>Microsoft.Windows.AppLifecycle.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.AppNotifications.Builder.Projection.dll">
+      <PackagePath>Microsoft.Windows.AppNotifications.Builder.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.AppNotifications.Projection.dll">
+      <PackagePath>Microsoft.Windows.AppNotifications.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.ApplicationModel.DynamicDependency.Projection.dll">
+      <PackagePath>Microsoft.Windows.ApplicationModel.DynamicDependency.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.ApplicationModel.Resources.Projection.dll">
+      <PackagePath>Microsoft.Windows.ApplicationModel.Resources.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.ApplicationModel.WindowsAppRuntime.Projection.dll">
+      <PackagePath>Microsoft.Windows.ApplicationModel.WindowsAppRuntime.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.Management.Deployment.Projection.dll">
+      <PackagePath>Microsoft.Windows.Management.Deployment.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.PushNotifications.Projection.dll">
+      <PackagePath>Microsoft.Windows.PushNotifications.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.Security.AccessControl.Projection.dll">
+      <PackagePath>Microsoft.Windows.Security.AccessControl.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.System.Power.Projection.dll">
+      <PackagePath>Microsoft.Windows.System.Power.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.System.Projection.dll">
+      <PackagePath>Microsoft.Windows.System.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.Windows.Widgets.Projection.dll">
+      <PackagePath>Microsoft.Windows.Widgets.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\lib\net6.0-windows10.0.18362.0\Microsoft.WindowsAppRuntime.Bootstrap.Net.dll">
+      <PackagePath>Microsoft.WindowsAppRuntime.Bootstrap.Net.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\system.speech\8.0.0\runtimes\win\lib\net8.0\System.Speech.dll">
+      <PackagePath>System.Speech.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ar\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ar\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ca\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ca\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\cs\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>cs\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\da\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>da\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\de\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>de\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\el\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>el\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\es\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>es\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\fi\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>fi\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\fr\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>fr\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\he\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>he\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\hi\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>hi\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\hr\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>hr\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\hu\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>hu\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\id\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>id\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\it\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>it\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ja\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ja\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ko\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ko\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ms\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ms\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\nb\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>nb\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\nl\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>nl\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\pl\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>pl\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\pt-BR\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>pt-BR\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\pt\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>pt\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ro\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ro\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\ru\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>ru\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\sk\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>sk\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\sv\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>sv\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\th\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>th\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\tr\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>tr\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\uk\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>uk\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\vi\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>vi\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\zh-HK\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>zh-HK\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\zh-Hans\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>zh-Hans\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\zh-Hant\Microsoft.Maui.Controls.resources.dll">
+      <PackagePath>zh-Hant\Microsoft.Maui.Controls.resources.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.graphics.win2d\1.2.0\runtimes\win-x64\native\Microsoft.Graphics.Canvas.dll">
+      <PackagePath>Microsoft.Graphics.Canvas.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\runtimes\win10-x64\native\Microsoft.WindowsAppRuntime.Bootstrap.dll">
+      <PackagePath>Microsoft.WindowsAppRuntime.Bootstrap.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\XamlDiagnostics\Mobile\Microsoft.Maui.Controls.HotReload.Forms.dll">
+      <PackagePath>Microsoft.Maui.Controls.HotReload.Forms.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\XamlDiagnostics\Mobile\Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll">
+      <PackagePath>Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\XamlDiagnostics\Mobile\Microsoft.VisualStudio.DesignTools.TapContract.dll">
+      <PackagePath>Microsoft.VisualStudio.DesignTools.TapContract.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\XamlDiagnostics\Mobile\Microsoft.VisualStudio.DesignTools.XamlTapContract.dll">
+      <PackagePath>Microsoft.VisualStudio.DesignTools.XamlTapContract.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.compatibility\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.Compatibility.pri">
+      <PackagePath>Microsoft.Maui.Controls.Compatibility.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.controls.core\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.Controls.pri">
+      <PackagePath>Microsoft.Maui.Controls.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Admin\.nuget\packages\microsoft.maui.core\8.0.100\lib\net8.0-windows10.0.19041\Microsoft.Maui.pri">
+      <PackagePath>Microsoft.Maui.pri</PackagePath>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResolvedSDKReference Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.5.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.5</Name>
+      <Version>5001.214.1843.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.5, MinVersion = 5001.214.1843.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.5.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.5.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.5</Name>
+      <Version>5001.214.1843.0</Version>
+      <Architecture>win32</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.5, MinVersion = 5001.214.1843.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.5.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-x64\Microsoft.WindowsAppRuntime.1.5.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.5</Name>
+      <Version>5001.214.1843.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.5, MinVersion = 5001.214.1843.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-x64\Microsoft.WindowsAppRuntime.1.5.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-arm64\Microsoft.WindowsAppRuntime.1.5.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.5</Name>
+      <Version>5001.214.1843.0</Version>
+      <Architecture>arm64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.5, MinVersion = 5001.214.1843.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\Admin\.nuget\packages\microsoft.windowsappsdk\1.5.240802000\buildTransitive\..\tools\MSIX\win10-arm64\Microsoft.WindowsAppRuntime.1.5.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+  </ItemGroup>
+</Project>

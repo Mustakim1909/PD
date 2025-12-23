@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|c:\\users\\admin\\source\\repos\\imagedownloader\\imagedownloader\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|solutionrelative:imagedownloader\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|c:\\users\\admin\\source\\repos\\imagedownloader\\imagedownloader\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|solutionrelative:imagedownloader\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|c:\\users\\admin\\source\\repos\\imagedownloader\\imagedownloader\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|solutionrelative:imagedownloader\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|c:\\users\\admin\\source\\repos\\imagedownloader\\imagedownloader\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|solutionrelative:imagedownloader\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|c:\\users\\admin\\source\\repos\\imagedownloader\\imagedownloader\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|solutionrelative:imagedownloader\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|c:\\users\\admin\\source\\repos\\imagedownloader\\imagedownloader\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B4E7C9FA-F5E9-4CF2-A200-7169258A0F4F}|ImageDownloader\\ImageDownloader.csproj|solutionrelative:imagedownloader\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 167,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\MainPage.xaml",
+              "RelativeDocumentMoniker": "ImageDownloader\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\MainPage.xaml",
+              "RelativeToolTip": "ImageDownloader\\MainPage.xaml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-16T05:53:07.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "ImageDownloader\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\MainPage.xaml.cs",
+              "RelativeToolTip": "ImageDownloader\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAANoDAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:52:57.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "ImageDownloader\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\MauiProgram.cs",
+              "RelativeToolTip": "ImageDownloader\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:42:03.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "ImageDownloader\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\Models\\ProductImage.cs",
+              "RelativeToolTip": "ImageDownloader\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:25:48.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ImageDownloader\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\App.xaml.cs",
+              "RelativeToolTip": "ImageDownloader\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:25:04.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\App.xaml",
+              "RelativeDocumentMoniker": "ImageDownloader\\App.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ImageDownloader\\ImageDownloader\\App.xaml",
+              "RelativeToolTip": "ImageDownloader\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-16T05:24:50.51Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
